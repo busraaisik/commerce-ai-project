@@ -42,3 +42,8 @@ AI destekli dashboard sistemi ile:
 - KPI görselleştirmeleri
 
 sunulmaktadır.
+
+## 👩‍💻 Contributors
+
+- Büşra Işık
+- Senanur Şahin
